@@ -1,0 +1,1 @@
+{"name":"tronera-nova","main":"server.js","scripts":{"start":"node server.js"},"dependencies":{"ws":"^8.18.0"}}
